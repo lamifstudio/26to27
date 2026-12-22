@@ -428,7 +428,7 @@ function finale(){mode='final';fw=[];const w=180,h=320,c=mk(w,h),g=c.getContext(
  p(6,187,168,64,INK);p(8,189,164,60,'#fff');p(8,222,164,2,'#d9c3e0');
  word(g,'SCORE',42,200,2,INK);word(g,String(score()),121,195,4,'#e5233d');
  g.drawImage(SP.coin,16,226);word(g,String(sum(coins)),62,231,2,INK);g.drawImage(SP.star,90,229);word(g,sum(best)+'/24',138,231,2,INK);
- word(g,'LAMIFSTUDIO.GITHUB.IO/26TO27',90,256,1,INK);word(g,'LAMIF STUDIO',90,271,2,'#e5233d');word(g,'8 ANS',90,288,2,INK);
+ word(g,'LAMIF STUDIO',90,262,2,'#e5233d');word(g,'8 ANS',90,281,2,INK);
  const cc=mk(1080,1920),cg=cc.getContext('2d');cg.imageSmoothingEnabled=false;cg.drawImage(c,0,0,1080,1920);logo(cg,54,600,222);
  const url=cc.toDataURL('image/png');$('cardimg').src=url;cardFile=null;$('b-share').hidden=true;
  let top_=false;try{top_=window.top===window}catch{}
